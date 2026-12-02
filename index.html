@@ -17,6 +17,8 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system
 h1,h2{font-family:"Chakra Petch",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
 h1{font-size:clamp(34px,6vw,56px)}
 h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
+.kick{font:600 13px "Chakra Petch",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ship);margin-bottom:10px}
+.goal{font-size:clamp(17px,2vw,19px);color:var(--ink);margin:14px 0 0;max-width:44ch;line-height:1.5}
 .sub{color:var(--mute);margin:10px 0 0;max-width:46ch}
 .top{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}}
@@ -108,8 +110,10 @@ footer{color:var(--mute);font-size:13px}
 <nav class="tabs" aria-label="Sections"><a href="#ship" data-t="ship">Ship</a><a href="#joinsec" data-t="joinsec">Want in</a><a href="#nextsec" data-t="nextsec">Next</a><a href="#logsec" data-t="logsec">Log</a></nav>
 <div class="band" id="ship"><div class="wrap top">
   <div>
-    <h1>The journey of the Makimakala</h1>
-    <p class="sub">The Makimakala, HOMRA's home ship and an Idris, working its way through every mission in the verse. Pick the ones you want to fly and the most wanted get scheduled.</p>
+    <div class="kick">HOMRA &middot; The Makimakala</div>
+    <h1>Every mission in&nbsp;the&nbsp;verse</h1>
+    <p class="goal">That's the goal.  Our Idris, the Makimakala, is working through just about everything there is to do: every mission, hidden location and off-the-beaten-path quest we could catalog.</p>
+    <p class="sub">New faces and old crew alike are welcome aboard.  Mark the missions you want in on, and the most wanted become org events.</p>
     <div class="status">
       <div class="k">Stationed</div>
       <div class="here" id="here"></div>
