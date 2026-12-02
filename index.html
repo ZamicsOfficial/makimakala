@@ -198,7 +198,7 @@ $('nm').value=mine.name;
 const renderBoard=()=>{const counts={},names={};
  all.forEach(r=>{(r.picks||[]).forEach(k=>{counts[k]=(counts[k]||0)+1;(names[k]=names[k]||[]).push(r.name||'Someone')})});
  const q=($('q').value||'').trim().toLowerCase(),hit=x=>!q||[x.m,x.loc,x.sys,x.t,x.legal].join(' ').toLowerCase().includes(q);
- const lim=matchMedia('(max-width:899px)').matches?8:40,bl=D.board.filter(hit),shown=q||showAll?bl:bl.slice(0,lim);
+ const lim=matchMedia('(max-width:899px)').matches?8:40,bl=D.board.filter(hit).sort((a,b)=>(counts[b.k]||0)-(counts[a.k]||0)),shown=q||showAll?bl:bl.slice(0,lim);
  $('showall').hidden=!!q||showAll||bl.length<=lim;
  $('qmsg').textContent=q?`${bl.length} catalog ${bl.length===1?'mission':'missions'} match`:'';
  $('board').innerHTML=(shown.length?'':'<li class="empty">No catalog missions match. Try another word, or request it below.</li>')+shown.map(x=>{const on=mine.picks.includes(x.k),c=counts[x.k]||0;
